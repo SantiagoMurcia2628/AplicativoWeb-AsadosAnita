@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="content"></div>
+
+    <script>
+        async function loadContent(page) {
+            try {
+                const response = await fetch(page);
+                const content = await response.text();
+                document.getElementById('content').innerHTML = content;
+            } catch (error) {
+                console.error('Error loading content:', error);
+            }
+        }
+
+        // Cargar la página de inicio por defecto
+        loadContent('home.html');
+
+        // Ejemplo de cómo cargar otras páginas
+        // loadContent('reservas.html');
+        // loadContent('menu.html');
+    </script>
+</body>
+</html>

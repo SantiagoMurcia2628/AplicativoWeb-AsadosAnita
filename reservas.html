@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Link para el icono de la pestaña del navegador-->
+    <link rel="icon" href="assets/img/logo fondo beige.png">
+    <link rel="stylesheet" href="assets/Styles/styles-reservas.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Reservas AsadosAnita</title>
+</head>
+<body>
+  <header class="header">
+    <div class="navbar">
+        <img src="assets/img/logofoto original.png" alt="" srcset="">
+        <button class="open-menu" aria-label="Abrir menú">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="menu">
+          <button class="close-menu" aria-label="Cerrar menú">
+              <i class="fa-solid fa-x"></i>
+          </button>
+          <li><a id="home-page" href="home.html">home</a></li>
+          <li><a id="nosotros-page" href="nosotros.html">nosotros</a></li>
+          <li><a id="menu-page" href="menu.html">menú</a></li>
+          <li><a id="reservas-page" href="reservas.html">reservas</a></li>
+          <li><a id="induccion-page" href="induccion.html">inducción</a></li>
+          <li><a id="cont&ubic-page" href="cont&ubic.html">contacto</a></li>
+          <li><a id="administración-page" href="admin.html">administración</a></li>
+          <div class="icon">
+              <a href="login.html"><i class="fa-regular fa-user"></i></a>
+          </div>
+        </ul>
+    </div>
+</header>
+<h2 style="text-align: center; color: #f6f6f6; margin: 20px 0;">Reserva tu mesa y vive la experiencia de AsadosAnita</h3>
+<form id="form-comensales" class="container-general">
+  <div id="selectPeople" class="selectPeople column opacidad">
+    <div class="contenido-text">
+      <h1 class="Reservation-title responsive-tittle">Elige el numero de personas</h1>
+      <p class="Reservation-subtitle responsive-text">Si necesitas una reserva más grande</p>
+      <a href="" class="Reservation-link"><b>Comunícate con nosotros</b></a>
+    </div>
+    <div id="form-num" class="form-num-personas">
+      <div class="cont-num">
+        <div class="people-container">
+          <a href="#" id="num" onclick="guardarNum(2)" class="people num">
+            <i class="fa-solid fa">2</i>
+          </a>
+          <a href="#" id="num" onclick="guardarNum(3)" class="people num">
+            <i class="fa-solid fa">3</i>
+          </a>
+          <a href="#" id="num" onclick="guardarNum(4)" class="people num">
+            <i class="fa-solid fa">4</i>
+          </a>
+          <a href="#" id="num" onclick="guardarNum(5)" class="people num">
+            <i class="fa-solid fa">5</i>
+          </a>
+          <a href="#" id="num" onclick="guardarNum(6)" class="people num">
+            <i class="fa-solid fa">6</i>
+          </a>
+          <a href="#" id="num" onclick="guardarNum(7)" class="people num">
+            <i class="fa-solid fa">7</i>
+          </a>
+          <a href="#" id="num" onclick="guardarNum(8)" class="people num">
+            <i class="fa-solid fa">8</i>
+          </a>
+          <a href="#" id="num" onclick="guardarNum(9)" class="people num">
+            <i class="fa-solid fa">9</i>
+          </a>
+          <a href="#" id="num" onclick="guardarNum(10)" class="people num">
+            <i class="fa-solid fa">10</i>
+          </a>
+          <div class="people plus num">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+        </div>
+      </div>
+      <button class="boton-accion" type="submit">Siguiente</button>
+    </div>
+  </div>
+</form>
+<form id="form-fecha" class="container-general">
+  <div id="selectDate" class="selectPeople column opacidad">
+    <!-- Contenido de la web de la fecha -->
+      <div class="contenido-text">
+        <h1 class="Reservation-title responsive-tittle">fecha</h1>
+        <p class="Reservation-subtitle responsive-text">Selecciona la fecha para tu reserva</p>
+      </div>
+    <div class="container">
+      <div class="calendar">
+        <div class="header">
+          <div class="month"></div>
+          <div class="btns">
+            <div class="btn today-btn">
+              <i class="fas fa-calendar-day"></i>
+            </div>
+            <div class="btn prev-btn">
+              <i class="fas fa-chevron-left"></i>
+            </div>
+            <div class="btn next-btn">
+              <i class="fas fa-chevron-right"></i>
+            </div>
+          </div>
+        </div>
+        <div class="weekdays">
+          <div class="day">Dom</div>
+          <div class="day">Lun</div>
+          <div class="day">Mar</div>
+          <div class="day">Mie</div>
+          <div class="day">Jue</div>
+          <div class="day">Vie</div>
+          <div class="day">Sab</div>
+        </div>
+        <div class="days">
+          <!-- lets add days using js -->
+        </div>
+      </div>
+      <button class="boton-accion" type="submit">Siguiente</button>
+    </div>
+  </div>
+</form>
+<form id="form-hora" class="container-general">
+  <div id="selectHour" class="selectPeople column opacidad">
+    <!-- Contenido de la web de la hora -->
+    <div class="contenido-text">
+      <h1 class="Reservation-title responsive-tittle">Elige la hora</h1>
+      <div style="margin-top: 18px;" class="Reservation-subtitle">
+      <p>si necesitas otro horario distinto</p>
+      </div>
+      <a href="" class="Reservation-link"><b>Comunícate con nosotros</b></a>
+    </div>
+    <div id="form-num" class="form-num-personas">
+      <div class="cont-num">
+        <div class="people-container">
+          <a href="#" id="num2" onclick="guardarHora('14:00:00')" class="people num-h">
+            <i class="fa-solid fa">2 pm</i>
+          </a>
+          <a href="#" id="num2" onclick="guardarHora('15:00:00')" class="people num-h">
+            <i class="fa-solid fa">3 pm</i>
+          </a>
+          <a href="#" id="num2" onclick="guardarHora('16:00:00')" class="people num-h">
+            <i class="fa-solid fa">4 pm</i>
+          </a>
+          <a href="#" id="num2" onclick="guardarHora('17:00:00')" class="people num-h">
+            <i class="fa-solid fa">5 pm</i>
+          </a>
+          <a href="#" id="num2" onclick="guardarHora('18:00:00')" class="people num-h">
+            <i class="fa-solid fa">6 pm</i>
+          </a>
+          <a href="#" id="num2" onclick="guardarHora('19:00:00')" class="people num-h">
+            <i class="fa-solid fa">7 pm</i>
+          </a>
+          <a href="#" id="num2" onclick="guardarHora('20:00:00')" class="people num-h">
+            <i class="fa-solid fa">8 pm</i>
+          </a>
+          <a href="#" id="num2" onclick="guardarHora('21:00:00')" class="people num-h">
+            <i class="fa-solid fa">9 pm</i>
+          </a>
+          <a href="#" id="num2" onclick="guardarHora('22:00:00')" class="people num-h">
+            <i class="fa-solid fa">10 pm</i>
+          </a>
+          <div class="people plus num">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+        </div>
+      </div>
+      <button class="boton-accion" type="submit">Siguiente</button>
+    </div>
+  </div>
+</form>
+
+<form id="form-mesa" class="container-general">
+  <div class="column4 opacidad">
+    <div class="mesas-imagen-container">
+      <h1>Mesas disponibles</h1>
+      <img id="mesas-img" class="mesas-img" src="assets/img/pov-restaurante2.jpg" alt="las Mesas disponibles son verdes">
+      <div id="mesas-container" class="cont-mesas">
+        <!-- Aquí se agregarán los botones de las mesas disponibles -->
+      </div>
+    </div>
+    <button class="boton-accion" type="submit">Siguiente</button>
+  </div>
+</form>
+
+<div id="historial" class="historial">
+  <div class="cont-historial">
+    <div class="column2 info reserva opacidad">
+      <h3 class="Reservation-title responsive-tittle">Confirma tus datos</h3>
+      <p class="responsive-text">Fecha: <span id="fecha"></span></p>
+      <p class="responsive-text">Hora: <span id="hora"></span></p>
+      <p class="responsive-text">Número de personas: <span id="numPersonas"></span></p>
+      <p class="responsive-text">Número de mesa: <span id="mesa"></span></p>
+    </div>
+  </div>
+  <div id="accionnes" class="accionnes">
+    <a type="submit" class="boton-accion " href="">Cancelar</a>
+    <a onclick="mostrarInfoPago() " class="boton-accion" href="#">Confirmar</a>
+  </div>
+</div>
+<div id="infoPago" class="InfoPago">
+  <div class="cont-infoPago column2 opacidad">
+    <h3 class="Reservation-title responsive-tittle">Información de pago</h3>
+    <p class="responsive-text">El costo de tu reserva es de: $10.000</p>
+    <p class="responsive-text">Metodos de pago: nequi 3207437519</p>
+    <p class="responsive-text">1. Pon tu nombre registrado en la página Web en la descripción del pago</p>
+    <p class="responsive-text">2. Manda el comprobante a este numero: 3207437519</p>
+  </div>
+  <div id="accionnes" class="accionnes">
+    <a type="submit" class="boton-accion " href="">Cancelar</a>
+    <a onclick="mostrarInfoFinal(), reservarMesa()" class="boton-accion" href="#">Confirmar</a>
+  </div>
+</div>
+<div id="infoFinal" class="final-message">
+  <div class="cont-infoFinal column3 opacidad">
+    <h1 class="Reservation-title responsive-tittle">¡Gracias por reservar con nosotros!</h1>
+    <p class="responsive-text">Cuando confirmemos tu reserva recibiras un correo</p>
+    <p class="responsive-text">Te esperamos en AsadosAnita</p>
+    <a class="boton-accion" href="home.html">Volver al home</a>
+  </div>
+</div>
+<footer>
+  <div class="cont-footer">
+    <ul class="social-icons">
+      <li class="icon-element"><a href="#" class="icons"><i class="fa-brands fa-facebook-f"></i></a>          </li>
+      <li class="icon-element"><a href="https://www.instagram.com/asados_anita/?hl=es" class="icons "><i class="fa-brands fa-instagram"></i></a></li>
+      <li class="icon-element"><a href="#" class="icons "><i class="fa-brands fa-google"></i></a></li>
+    </ul>
+    <ul class="menu-f">
+      <li class="menu-element">
+        <a href="#inicio" class="menu-icon">Inicio</a>
+      </li>
+      <li class="menu-element">
+        <a href="" class="menu-icon">El LUGAR</a>
+      </li>
+      <li class="menu-element">
+        <a href="menu.html" class="menu-icon">MENU</a>
+      </li>
+      <li class="menu-element">
+        <a href="" class="menu-icon">RESERVAS</a>
+      </li>
+    </ul>
+    <p class="text">@2024 | Todos los derechos reservados</p>
+  </div>
+</footer>
+  <script src="assets/js/reservas.js"></script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+@font-face {
+    font-family: Lulo-Clean-W01-One-Bold;
+    src: url("../fuentes/FontsFree-Net-Lulo-Clean-W01-One-Bold.ttf");
+    font-weight: bold;
+    font-style: normal;
+}
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: Lulo-Clean-W01-One-Bold;
+}
+html{
+    scroll-behavior: smooth;
+}
+.header{
+    width: 100%;
+    height: auto;
+}
+.navbar img{
+    max-width: 50%;
+    height: 40px;
+    border-radius: 10px;
+}
+.navbar{
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    padding: 10px 30px;
+    align-items: center;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-size: cover;
+    border-radius: 0px 0px 15px 15px;
+}
+.menu{
+    display: flex;
+    flex-flow: row wrap;
+    gap: 30px;
+}
+.menu li{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+.menu li a{
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: #fff;
+    text-transform: capitalize;
+}
+.menu li a::after{
+    content: '';
+    display: block;
+    width: 0%;
+    height: 2px;
+    background: #fff;
+    margin: auto;
+    transition: width .4s;
+}
+.menu li a:hover::after{
+    width: 100%;
+}
+.icon a{
+    color: #fff;
+    font-size: 20px;
+}
+/* Seccion de navbar para mobiles */
+.open-menu, .close-menu{
+    display: none;
+}
+@media (max-width: 1035px) {
+    .header{
+        width: 100%;
+        height: auto;
+    }
+    .menu{
+        background-color: #2e2824;
+        display: flex;
+        flex-flow: column;
+        align-items: center;
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        gap: 30px;
+        height: 100%;
+        overflow-y: auto;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s;
+    }
+    .open-menu, .close-menu{
+        display: block;
+        border: none;
+        background: none;
+        cursor: pointer;
+        color: #fff;
+    }
+    .close-menu{
+        align-self: flex-end;
+        padding: 20px 13px;
+    }
+    .menu_opened {
+        opacity: 1;
+        pointer-events: all;
+    }
+}
+:root{
+    --bodyBg:url(../img/fondo-mini4.svg);
+    --formBg:#2e2824;
+    --textColor:#fff;
+    --Color1:#684c39;
+    --Color2:#7a4d1d;
+    --Color3:#a87e54;
+    --Color4:#cba988;
+
+}
+
+body{
+    color: var(--textColor);
+    background: var(--bodyBg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column wrap;
+    height: auto;
+    gap: 20px;
+}
+.container-cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+    gap: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.icons{
+    color: #2b1f13;
+    font-size: 32px;
+    display: inline-block;
+    margin: 0 10px;
+    transition: 0.5s;
+}
+.icons:hover {
+    transition: 0.5s;
+    color: #f6f6f6;
+    transform: translateY(-10px);
+}
+
+/** Tarjetas Restaurante **/
+.card {
+    padding: 20px;
+    width: 280px;
+    min-height: 370px;
+    border-radius: 20px;
+    background: var(--Color1);
+    box-shadow: 2px 2px 5px var(--Color3),
+                -2px -2px 5px var(--Color3);
+    transition: 0.4s;
+}
+.img-card{
+    width: 100%;
+    max-height: 170px;
+    border-radius: 15px;
+    background: #313131;
+    box-shadow: inset 5px 5px 3px #2f2f2f,
+                inset -5px -5px 3px #333333;
+    object-fit: cover;
+}
+
+.card:hover {
+    translate: 0 -10px;
+}
+
+.card-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--textColor);
+    margin: 15px 0 0 10px;
+    text-align: center;
+}
+
+.card-image {
+    min-height: 170px;
+}
+
+.card-body {
+    margin: 13px 0 0 10px;
+    color: rgb(184, 184, 184);
+    font-size: 10px;
+}
+
+.footer {
+    float: right;
+    margin: 28px 0 0 18px;
+    font-size: 8px;
+    color: #b3b3b3;
+}
+
+.by-name {
+    font-weight: 700;
+}
+/* Contenido del footer*/
+footer{
+    position: relative;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-size: cover;
+    min-height: 100px;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.social-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin: 10px 5px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.icon-element{
+    list-style: none;
+}
+.icons{
+    color: #f6f6f6;
+    font-size: 32px;
+    display: inline-block;
+    margin: 0 10px;
+    transition: 0.5s;
+}
+.icons:hover {
+    transition: 0.5s;
+    color: #f6f6f6;
+    transform: translateY(-10px);
+}
+.menu-f{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    align-items: center;
+    margin: 0 10px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.menu-element{
+    list-style: none;
+}
+.menu-icon{
+    color: #f6f6f6;
+    font-size: 20px;
+    display: inline-block;
+    text-decoration: none;
+    margin: 5px 10px;
+    opacity: 0.5;
+    transition: 0.3s;
+}
+.menu-icon:hover{
+    opacity: 1;
+}
+.text{
+    color: #f6f6f6;
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-size: 20px;
+}

@@ -1,0 +1,162 @@
+<!-- Este es el Home de la pagina -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Link para el icono de la pestaña del navegador-->
+    <link rel="icon" href="assets/img/logo fondo beige.png">
+    <!-- Link para los estilos, la carpeta se llama Styles, y el fichero es styles-home.css-->
+    <link rel="stylesheet" href="assets/Styles/styles-home.css">
+    <!-- Link para los iconos utilizados en la página -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <title>Home AsadosAnita</title>
+</head>
+<!-- id en el body para redireccionar al usuario cuando den click en el inicio de el header -->
+<body id="inicio">
+<header class="header">
+    <div class="navbar">
+        <img src="assets/img/logofoto original.png" alt="" srcset="">
+        <button class="open-menu" aria-label="Abrir menú">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="menu">
+          <button class="close-menu" aria-label="Cerrar menú">
+              <i class="fa-solid fa-x"></i>
+          </button>
+          <li><a id="home-page" href="home.html">home</a></li>
+          <li><a id="nosotros-page" href="nosotros.html">nosotros</a></li>
+          <li><a id="menu-page" href="menu.html">menú</a></li>
+          <li><a id="reservas-page" href="reservas.html">reservas</a></li>
+          <li><a id="induccion-page" href="induccion.html">inducción</a></li>
+          <li><a id="cont&ubic-page" href="cont&ubic.html">contacto</a></li>
+          <li><a id="administración-page" href="admin.html">administración</a></li>
+          <div class="icon">
+              <a href="login.html"><i class="fa-regular fa-user"></i></a>
+          </div>
+        </ul>
+    </div>
+</header>
+<!-- Container general en el cual van a estar todas las partes del home o inicio -->
+<div class="container">
+  <!-- Comienzo de la Portada de el home (el "banner" en las clases,
+    es la que hace que tenga el background fijo, para entender mejor revisar el CSS de Home)-->
+  <div class="Home banner">
+    <div class="Portada">
+      <h1>ASADOS ANITA</h1>
+      <h2>TU RESTAURANTE DE CONFIANZA</h2>
+      <a href="menu.html">MENÚ</a>
+    </div>
+  </div>
+  <!-- Contenido de las reservas -->
+  <div class="reservas banner opacidad">
+    <h1 class="responsive-tittle">reservas</h1>
+
+    <div class="card-l">
+      <div class="loader">
+        <p>somos</p>
+        <div class="words">
+          <span class="word">tradición</span>
+          <span class="word">pasión</span>
+          <span class="word">momentos</span>
+          <span class="word">frescura</span>
+          <span class="word">tradición</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card__content responsive-text">
+        <h2 style="text-align: center;">Un sistema de reservas rápido, sencillo y eficiente para que asegures tu lugar en nuestro negocio. Con solo unos pocos clics, puedes programar tu visita y disfrutar de nuestros servicios sin preocupaciones.</h2>
+      </div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+    </div>
+    <!-- card 2
+    <div class="card card2">
+      <div class="card__content"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+    </div> -->
+  </div>
+  <!-- LLamo "span" a secciones que son meramente informativas como publicidad -->
+  <div class="span1 banner opacidad">
+    <div class="cont-span1">
+      <h1 class="responsive-tittle">EL ASADO PERFECTO A TIEMPO</h1>
+      <div class="card">
+        <div class="card__content_img">
+          <img class="img-span" src="assets/img/platanito.JPG" alt="">
+        </div>
+        <div class="blob"></div>
+        <div class="blob"></div>
+        <div class="blob"></div>
+        <div class="blob"></div>
+      </div>
+    </div>
+  </div>
+  <div class="span2 banner opacidad">
+    <h1 class="responsive-tittle">REFRESCATE CON NUESTRA AMPLIA ELECCION DE BEBIDAS</h1>
+    <div class="card">
+      <div class="card__content responsive-text">
+        <h2 style="text-align: center;">Limonadas - Malteadas - Jugos Naturales</h2>
+      </div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+    </div>
+  </div>
+  <!-- seccion Galeria -->
+  <div class="span3 banner">
+    <h1 class="responsive-tittle">GAlERIA</h1>
+    <div class="imagenesGaleria">
+        <img src="assets/img/logo fondo beige.png" alt="">
+        <img src="assets/img/mesa.jpg" alt="">
+        <img src="assets/img/mesa2.jpg" alt="">
+        <img src="assets/img/parrilla1.jpg" alt="">
+        <img src="assets/img/restaurante-afuera-edit.JPG" alt="">
+        <img src="assets/img/terraza 1 - copia.jpg" alt="">
+    </div>
+  </div>
+  <!-- Seccion suscribe -->
+  <div class="Suscríbete banner">
+    <h3 class="responsive-tittle">RECIBE NUESTROS CORREOS</h3>
+    <input type="email" placeholder="Ingresa tu email aquí">
+    <a href="">SUSCRÍBETE</a>
+  </div>
+</div>
+<!-- Usamos iconos de la pagnia Fontaweasome, previamete linkeado en el head del html -->
+<footer>
+  <div class="cont-footer">
+    <ul class="social-icons">
+      <li class="icon-element"><a href="#" class="icons"><i class="fa-brands fa-facebook-f"></i></a>          </li>
+      <li class="icon-element"><a href="https://www.instagram.com/asados_anita/?hl=es" class="icons "><i class="fa-brands fa-instagram"></i></a></li>
+      <li class="icon-element"><a href="#" class="icons "><i class="fa-brands fa-google"></i></a></li>
+    </ul>
+    <ul class="menu-f">
+      <li class="menu-element">
+        <a href="#inicio" class="menu-icon">Inicio</a>
+      </li>
+      <li class="menu-element">
+        <a href="" class="menu-icon">El LUGAR</a>
+      </li>
+      <li class="menu-element">
+        <a href="menu.html" class="menu-icon">MENU</a>
+      </li>
+      <li class="menu-element">
+        <a href="" class="menu-icon">RESERVAS</a>
+      </li>
+    </ul>
+    <p class="text">@2024 | Todos los derechos reservados</p>
+  </div>
+</footer>
+      <!-- El "defer en el script significa que espera a que cargue el html
+        y css y despues carga el js" -->
+      <script defer src="assets/js/home.js"></script>
+</body>
+</html>

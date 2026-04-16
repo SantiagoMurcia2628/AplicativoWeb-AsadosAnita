@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inducción AsadosAnita</title>
+    <!--Link para el icono de la pestaña del navegador-->
+    <link rel="icon" href="assets/img/logo fondo beige.png">
+    <link rel="stylesheet" href="assets/Styles/styles-induccion-g.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .video-container {
+            display: none;
+        }
+    </style>
+    <script>
+        function mostrarVideo(id) {
+            var video = document.getElementById(id);
+            if (video.style.display === "none") {
+                video.style.display = "block";
+            } else {
+                video.style.display = "none";
+            }
+        }
+    </script>
+</head>
+<body>
+<header class="header">
+  <div class="navbar">
+      <img src="assets/img/logofoto original.png" alt="" srcset="">
+      <button class="open-menu" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars"></i>
+      </button>
+      <ul class="menu">
+        <button class="close-menu" aria-label="Cerrar menú">
+            <i class="fa-solid fa-x"></i>
+        </button>
+        <li><a id="home-page" href="home.html">home</a></li>
+        <li><a id="nosotros-page" href="nosotros.html">nosotros</a></li>
+        <li><a id="menu-page" href="menu.html">menú</a></li>
+        <li><a id="reservas-page" href="reservas.html">reservas</a></li>
+        <li><a id="induccion-page" href="induccion.html">inducción</a></li>
+        <li><a id="cont&ubic-page" href="cont&ubic.html">contacto</a></li>
+        <li><a id="administración-page" href="admin.html">administración</a></li>
+        <div class="icon">
+            <a href="login.html"><i class="fa-regular fa-user"></i></a>
+        </div>
+      </ul>
+  </div>
+</header>
+<h2>induccion</h2>
+<!-- Contenedor donde se ven las tarjetas que redirecccionan a su categoria de induccion -->
+<div id="pagina-induccion" class="container">
+  <div class="row">
+    <div class="card-cocina">
+      <!-- Para esta pagina estoy usando Javascript para una vez clickeado una categoria,
+        esconder la interfaz inicial donde estan todas las categorias y el texto contextual,
+        y que aparezca solo el contenido de la categoria seleccionada-->
+      <a onclick="esconderHomeMostrarCocinero();" href="#" class="wrapper">
+        <div class="image">
+          <img src="assets/img/terraza 1.jpg" alt="terraza">
+          <div class="content">
+            <h5>Cocina</h5>
+            <p>Platos, procesos</p>
+          </div>
+        </div>  
+      </a>
+    </div>
+    <div class="card-mesero">
+      <a onclick="esconderHomeMostrarMesero();" href="#" class="wrapper">
+        <div class="image">
+          <img src="assets/img/mesa2.jpg" alt="mesa2">
+          <div class="content">
+            <h5>Mesero</h5>
+            <p>Protocolo, procesos</p>
+          </div>
+        </div>  
+      </a>
+    </div>
+    <div class="card-admin">
+      <a onclick="esconderHomeMostrarAdmin();" href="#" class="wrapper">
+        <div class="image">
+          <img src="assets/img/logo.jpg" alt="logo">
+          <div class="content">
+            <h5>Administrador</h5>
+            <p>Supervision</p>
+          </div>
+        </div>  
+      </a>
+    </div>
+  </div>
+  
+</div>
+<div id="ind-cocina">
+  <div class="container-cocina">
+    <div class="card">
+      <div class="card__content responsive-text">
+        <h2 style="text-align: center;">
+          Buscamos un cocinero comprometido y apasionado por la gastronomía, con conocimientos sólidos de las normas generales de cocina, incluyendo higiene, seguridad y organización. Valoramos una actitud positiva, tolerancia ante el estrés y capacidad para trabajar en equipo. Es esencial una comunicación asertiva que facilite la colaboración en un ambiente dinámico. Si tienes estas cualidades y ganas de crecer profesionalmente, ¡queremos conocerte!
+        </h2>
+      </div>
+      
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+    </div>
+    <div class="imagenes-cocina">
+      <div class="imagen-texto">
+        <img src="assets/img/Higiene_y_Seguridad-removebg-preview.png" alt="Cocinero 1" class="imagen-cocinero">
+        <div class="texto-cocinero">
+            <br><h3>Higiene y Seguridad <stylec></stylec></h3><br>
+            <p>En Asados Anita, la higiene y seguridad son nuestra prioridad. Aseguramos que cada miembro de nuestro equipo cumpla con las normas básicas de manipulación de alimentos y limpieza para garantizar la calidad de nuestros platos. El uso adecuado de utensilios y herramientas es esencial para mantener un ambiente seguro y eficiente.</p>
+        </div>
+      </div>
+      <div class="imagen-texto" style="display: flex; align-items: center; margin-bottom: 40px;">
+        <div class="texto-cocinero">
+          <br><h3>Organización y Trabajo </h3> <br>
+          <p>La organización en la cocina es clave para mantener la eficiencia durante los momentos de alta demanda. Trabajamos en un entorno dinámico donde la comunicación y el trabajo en equipo son fundamentales para cumplir con los estándares de calidad y tiempos de servicio que nuestros clientes esperan.</p>
+        </div>
+        <img src="assets/img/Organización_y_Trabajo-removebg-preview.png" alt="Cocinero 2" class="imagen-cocinero imagen-segunda" style="margin-left: 50px;">
+      </div>
+      <div class="imagenes-cocina">
+        <div class="imagen-texto">
+          <img src="assets/img/cocineroyyy-removebg-preview (2).png" alt="Imagen adicional" class="imagen-grande">
+          <div class="text-overlay">
+            <p style="max-width: 600px; margin-bottom: 20px; margin-left: 200px; ">
+            La cocina es el corazón de nuestro restaurante. Aquí es donde la magia sucede, con ingredientes frescos y técnicas culinarias que transforman cada plato en una experiencia única. En Asados Anita, nos enorgullece ofrecer platos deliciosos que no solo llenan el estómago, sino también el alma. Cada receta es preparada con amor y dedicación, y nuestro equipo de cocineros altamente capacitados se asegura de que cada plato cumpla con los más altos estándares de calidad. ¡Ven y disfruta de la pasión por la cocina!
+            </p>
+            <br><button class="btn-12" type="button" onclick="mostrarVideo('video-cocinero')"><span>Ver Inducción</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="video-container" id="video-cocinero">
+        <iframe width="500" height="300" style="margin-left: 400px;  " src="https://www.youtube.com/embed/A-bOrX4jty0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="ind-mesero">
+  <div class="container-cocina">
+    <div class="card">
+      <div class="card__content responsive-text">
+        <h2 style="text-align: center;">
+          Estamos en busca de un mesero profesional y comprometido, con dominio del protocolo de atención al cliente para brindar un servicio excepcional. Es fundamental contar con comunicación asertiva, responsabilidad y una actitud proactiva. Valoramos la disposición para trabajar en equipo y adaptarse a las necesidades de un entorno dinámico. Si eres apasionado por la atención al cliente y tienes estas cualidades, ¡únete a nuestro equipo!
+          </h2>
+      </div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+    </div>
+    <div class="imagenes-cocina">
+      <div class="imagen-texto">
+        <img src="assets/img/mesero1-removebg-preview.png" alt="Cocinero 1" class="imagen-cocinero">
+        <div class="texto-cocinero">
+          <br><h3>Atención al cliente</h3><br>
+          <p>Deben ser amables, pacientes y profesionales en todo momento. Escuchar activamente las necesidades de los clientes, prestando atención a cada detalle y mostrando un interés genuino por lo que dicen, es fundamental para brindar un servicio de calidad. Es importante ser empáticos, comprender las expectativas de los clientes.</p>
+        </div>
+      </div>
+      <div class="imagen-texto" style="display: flex; align-items: center; margin-bottom: 40px;">
+        <div class="texto-cocinero">
+          <br><h3>Toma de pedidos</h3> <br>
+          <p>Debe ser capaz de mantener una comunicación clara, precisa y efectiva en todo momento. Es esencial que, al interactuar con los clientes, se utilice un lenguaje sencillo, sin ambigüedades, para garantizar que comprendan las opciones del menú, las características de los platos y las recomendaciones.</p>
+        </div>
+        <img src="assets/img/MESERO_2-removebg-preview.png" alt="Cocinero 2" class="imagen-cocinero imagen-segunda" style="margin-left: 50px;">
+      </div>
+      <div class="vertical-center">
+        <div class="image-container">
+          <img src="assets/img/Imagen de WhatsApp 2024-12-09 a las 02.28.15_04fc0f80.jpg" alt="Imagen adicional" class="imagen-grande">
+          <div class="text-overlay">
+            <p style="max-width: 600px; margin-bottom: 20px; margin-left: 200px; ">
+            <br>El mesero es el alma de nuestro restaurante. Es quien lleva la magia de la cocina hasta tu mesa, creando una experiencia memorable con cada servicio. En Asados Anita, nos enorgullece contar con un equipo de meseros dedicados y amables que hacen de tu visita algo especial. Cada detalle importa: desde la calidez de su bienvenida hasta el cuidado en atender tus necesidades. Nuestros meseros no solo entregan platos, sino también sonrisas y momentos únicos que hacen que quieras regresar. ¡Ven y déjate atender con la pasión que nos caracteriza!
+            </p>
+            <br><button class="btn-12" type="button" onclick="mostrarVideo('video-mesero')"><span>Ver Inducción Mesero</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="video-container" id="video-mesero">
+        <iframe width="500" height="300" style="margin-left: 400px; " src="https://www.youtube.com/embed/FZcYRKQ3zlE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+  </div>
+</div>
+<div id="ind-admin">
+  <div class="container-cocina">
+    <div class="card">
+      <div class="card__content responsive-text">
+        <h2 style="text-align: center;">
+          Buscamos un administrador con habilidades de liderazgo sólido para gestionar equipos y operaciones de manera eficiente. Es fundamental que tenga un enfoque estratégico en el rendimiento económico, asegurando el cumplimiento de metas financieras. Además, valoramos la puntualidad, la organización y una comunicación asertiva que fomente un ambiente de trabajo colaborativo y productivo. Si cuentas con estas cualidades y estás listo para asumir retos, ¡te queremos en nuestro equipo!
+          </h2>
+      </div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+      <div class="blob"></div>
+    </div>
+    <div class="imagenes-cocina">
+      <div class="imagen-texto">
+        <img src="assets/img/png-clipart-graphics-business-administration-illustration-graphy-marketing-business-administration-stock-photography-removebg-preview.png" alt="Cocinero 1" class="imagen-cocinero">
+        <div class="texto-cocinero">
+            <br><br><h3>Historia</h3>
+            <br>
+            <br>
+            <br><p>El restaurante abrió sus puertas en 2005 con el objetivo de ofrecer una experiencia gastronómica única y satisfacer a la comunidad local con su oferta culinaria. Este propósito se ha mantenido como la base de todas sus operaciones y decisiones estratégicas, convirtiéndolo en un referente en la región.</p>
+        </div>
+      </div>
+      <div class="imagen-texto" style="display: flex; align-items: center; margin-bottom: 40px;">
+        <div class="texto-cocinero">
+          <br><h3> Filosofía del Restaurante</h3> <br>
+          <p>Desde su apertura en 2005, el restaurante ha estado guiado por una filosofía clara y constante: ofrecer una experiencia gastronómica que combine calidad, calidez y autenticidad. Este enfoque no solo se traduce en los platos que se sirven, sino en cada aspecto de la operación, desde la atención al cliente hasta la gestión interna.</p>
+        </div>
+        <img src="assets/img/admin-removebg-preview.png" alt="Cocinero 2" class="imagen-cocinero imagen-segunda" style="margin-left: 50px;">
+      </div>
+      <div class="vertical-center">
+        <div class="image-container">
+          <img src="assets/img/Funciones-del-administrador-removebg-preview.png" alt="Imagen adicional" class="imagen-grande">
+          <div class="text-overlay">
+            <p style="max-width: 600px; margin-bottom: 20px; margin-left: 200px; ">
+            <br>Un administrador de restaurante es el eje central que asegura el correcto funcionamiento de todas las áreas del establecimiento. Este rol requiere una combinación de habilidades técnicas, liderazgo y visión estratégica. A continuación, se describen las cualidades esenciales que debe poseer:
+            </p>
+            <br><button class="btn-12" type="button" onclick="mostrarVideo('video-admin')"><span>Ver Inducción Administrador</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="video-container" id="video-admin">
+        <iframe width="500" height="300" style="margin-left: 400px;" src="https://www.youtube.com/embed/A-bOrX4jty0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+  </div>
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<footer>
+  <div class="cont-footer">
+    <ul class="social-icons">
+      <li class="icon-element"><a href="#" class="icons"><i class="fa-brands fa-facebook-f"></i></a>          </li>
+      <li class="icon-element"><a href="https://www.instagram.com/asados_anita/?hl=es" class="icons "><i class="fa-brands fa-instagram"></i></a></li>
+      <li class="icon-element"><a href="#" class="icons "><i class="fa-brands fa-google"></i></a></li>
+    </ul>
+    <ul class="menu-f">
+      <li class="menu-element">
+        <a href="#inicio" class="menu-icon">Inicio</a>
+      </li>
+      <li class="menu-element">
+        <a href="" class="menu-icon">El LUGAR</a>
+      </li>
+      <li class="menu-element">
+        <a href="menu.html" class="menu-icon">MENU</a>
+        
+      </li>
+      <li class="menu-element">
+        <a href="" class="menu-icon">RESERVAS</a>
+      </li>
+    </ul>
+    <p class="text">@2024 | Todos los derechos reservados</p>
+  </div>
+</footer>
+<script src="assets/js/induccion.js"></script>
+</body>
+</html>

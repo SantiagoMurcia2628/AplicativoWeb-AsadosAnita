@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Link para el icono de la pestaña del navegador-->
+    <link rel="icon" href="assets/img/logo fondo beige.png">
+    <!-- Link para los estilos, la carpeta se llama Styles, y el fichero es styles-home.css-->
+    <link rel="stylesheet" href="assets/Styles/styles-admin.css">
+    <!-- Link para los iconos utilizados en la página -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <title>Document</title>
+</head>
+<body id="inicio">
+    <header class="header">
+        <div class="navbar">
+            <img src="assets/img/logofoto original.png" alt="" srcset="">
+            <button class="open-menu" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="menu">
+              <button class="close-menu" aria-label="Cerrar menú">
+                  <i class="fa-solid fa-x"></i>
+              </button>
+              <li><a id="home-page" href="home.html">home</a></li>
+              <li><a id="nosotros-page" href="nosotros.html">nosotros</a></li>
+              <li><a id="menu-page" href="menu.html">menú</a></li>
+              <li><a id="reservas-page" href="reservas.html">reservas</a></li>
+              <li><a id="induccion-page" href="induccion.html">inducción</a></li>
+              <li><a id="cont&ubic-page" href="cont&ubic.html">contacto</a></li>
+              <li><a id="administración-page" href="#inicio">administración</a></li>
+              <div class="icon">
+                  <a href="login.html"><i class="fa-regular fa-user"></i></a>
+              </div>
+            </ul>
+        </div>
+    </header>
+    <div class="select-btn">
+        <a href="#" id="btn-visualizar" class="btn" onclick="mostrarVisualizar()">Visualizar</a>
+        <a href="#" id="btn-agregar" class="btn" onclick="mostrarAgregar()">Agregar</a>
+        <a href="#" id="btn-eliminar" class="btn" onclick="mostrarEliminar()">Eliminar</a>
+        <a href="#" id="btn-modificar" class="btn" onclick="mostrarModificar()">Modificar</a>
+    </div>
+    <div class="container-general">
+      <div id="cont-visualizar" class="container visualizar">
+        <h1>Contenido de Visualizar Reserva</h1>
+        <ul id="lista-reservas" class="lista">
+          <!-- Las reservas se agregarán aquí dinámicamente -->
+        </ul>
+      </div>
+      <div id="cont-agregar" class="container agregar">
+        <h1 class="responsive-tittle">Contenido de Agregar reserva</h1>
+        <div class="cont-formulario">
+          <form class="form">
+              <p class="title responsive-text">Add reserva </p>
+              <p class="responsive-text">Ingresa los datos que se requieren para poder agregar la mesa. </p>
+              <div class="flex">
+                <label>
+                    <input class="campo" type="text" placeholder="Mesa" required>
+                </label>
+                <label>
+                    <input class="campo" type="text" placeholder="ID Cliente" required>
+                </label>
+              </div>  
+              <label>
+                  <input class="campo" type="text" placeholder="fecha" required>
+              </label>
+              <label>
+                  <input class="campo" type="text" placeholder="hora" required>
+              </label>
+              <label>
+                  <input class="campo" type="text" placeholder="numero de comensales" required>
+              </label>
+              <button class="submit" type="submit">agregar</button>
+          </form>
+        </div>
+      </div>
+      <div id="cont-eliminar" class="container eliminar">
+        <h1>Contenido de Eliminar Reserva</h1>
+        <ul id="lista" class="lista">
+          <!-- Las reservas se agregarán aquí dinámicamente -->
+        </ul>
+      </div>
+      <div id="cont-modificar" class="container modificar">
+        <h1 class="responsive-tittle">Contenido de modificar reserva</h1>
+        <div class="cont-formulario">
+          <form class="form2">
+            <p class="title responsive-text">Update reserva </p>
+            <p class="responsive-text">Ingresa los datos que se requieren para poder agregar la mesa. </p>
+            <div class="flex">
+              <label>
+                <input class="campo responsive-text" id="idReserva" type="text" placeholder="id Reserva a modificar" required>
+              </label>
+              <label>
+                <input class="campo responsive-text" id="idMesa" type="text" placeholder="Mesa" required>
+              </label>
+              <label>
+                <input class="campo responsive-text" id="idCliente" type="text" placeholder="ID Cliente" required>
+              </label>
+            </div>
+            <label>
+              <input class="campo" id="fecha" type="text" placeholder="fecha" required>
+            </label>
+            <label>
+              <input class="campo" id="hora" type="text" placeholder="hora" required>
+            </label>
+            <label>
+              <input class="campo" id="numComensales" type="text" placeholder="numero de comensales" required>
+            </label>
+            <button class="submit" type="submit">Modificar</button>
+        </form>
+        </div>
+      </div>
+    </div>
+    <footer>
+        <div class="cont-footer">
+          <ul class="social-icons">
+            <li class="icon-element"><a href="#" class="icons"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li class="icon-element"><a href="https://www.instagram.com/asados_anita/?hl=es" class="icons"><i class="fa-brands fa-instagram"></i></a></li>
+            <li class="icon-element"><a href="#" class="icons"><i class="fa-brands fa-google"></i></a></li>
+          </ul>
+          <ul class="menu-f">
+            <li class="menu-element">
+              <a href="#inicio" class="menu-icon">Inicio</a>
+            </li>
+            <li class="menu-element">
+              <a href="" class="menu-icon">El LUGAR</a>
+            </li>
+            <li class="menu-element">
+              <a href="menu.html" class="menu-icon">MENU</a>
+            </li>
+            <li class="menu-element">
+              <a href="" class="menu-icon">RESERVAS</a>
+            </li>
+          </ul>
+          <p class="text">@2024 | Todos los derechos reservados</p>
+        </div>
+    </footer>
+      <script defer src="assets/js/admin.js"></script>
+</body>
+</html>
